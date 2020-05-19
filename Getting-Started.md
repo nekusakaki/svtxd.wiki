@@ -59,4 +59,3 @@
 ![Match Timer](https://raw.githubusercontent.com/nekusakaki/svtxd/master/Wiki%20Images/Getting%20Started/match_timer.PNG)
 * Restart and stop your Turn Timer. Or just leave it at End.  
 ![End](https://raw.githubusercontent.com/nekusakaki/svtxd/master/Wiki%20Images/Getting%20Started/end.PNG)
-(TODO: Picture of Turn Timer on END)
