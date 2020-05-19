@@ -6,6 +6,7 @@
 * [Logging Matches](https://github.com/nekusakaki/svtxd/wiki/Getting-Started#logging-matches)
 * [Resetting the Deck Tracker](https://github.com/nekusakaki/svtxd/wiki/Getting-Started#resetting-the-deck-tracker)
 
+#
 ### Installing the App
 * [Download the zip file from this location.](http://www.mediafire.com/file/t655wlesyfajciq/SV_Tracker_v1.0.zip/file)
 * Extract the folder "SV Tracker" to a directory on your computer.
