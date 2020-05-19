@@ -1,10 +1,10 @@
 # Getting Started
-* Installing the App
-* Adding a Deck
-* Starting the Deck Tracker
-* Manual Deck Tracking
-* Logging Matches
-* Resetting the Deck Tracker
+* [Installing the App](https://github.com/nekusakaki/svtxd/wiki/Getting-Started#installing-the-app)
+* [Adding a Deck](https://github.com/nekusakaki/svtxd/wiki/Getting-Started#adding-a-deck)
+* [Starting the Deck Tracker](https://github.com/nekusakaki/svtxd/wiki/Getting-Started#starting-the-deck-tracker)
+* [Manual Deck Tracking](https://github.com/nekusakaki/svtxd/wiki/Getting-Started#manual-deck-tracking)
+* [Logging Matches](https://github.com/nekusakaki/svtxd/wiki/Getting-Started#logging-matches)
+* [Resetting the Deck Tracker](https://github.com/nekusakaki/svtxd/wiki/Getting-Started#resetting-the-deck-tracker)
 
 ### Installing the App
 * [Download the zip file from this location.](http://www.mediafire.com/file/t655wlesyfajciq/SV_Tracker_v1.0.zip/file)
